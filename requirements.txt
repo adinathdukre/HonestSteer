@@ -1,0 +1,10 @@
+# Python 3.12. Versions used for the reported results.
+steerability[vllm] @ git+https://github.com/generative-computing/steerability@4459fce2cf8737cf6e0811a33f4d5b01f0e4dcc6
+vllm==0.27.1
+transformers==5.12.1
+pandas==2.3.3
+pyarrow
+huggingface_hub
+matplotlib
+# IFEval checker
+instruction_following_eval @ git+https://github.com/josejg/instruction_following_eval@0c495b2f95155e8b10acb919ae283bfb4d5be6e2
