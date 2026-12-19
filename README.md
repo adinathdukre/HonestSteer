@@ -14,7 +14,7 @@
 ⚡ <a href="#-quick-start">Quick Start</a>
 </h3>
 
-**[Adinath](https://github.com/adinathdukre)**
+**Atharva Atul Rege, [Adinath Dukre](https://github.com/adinathdukre), Imran Razzak**
 
 </div>
 
